@@ -1,0 +1,21 @@
+{
+  "name": "expo-image-stale-image",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "expo": "~59.0.6",
+    "expo-image": "~59.0.5",
+    "expo-status-bar": "~59.0.0",
+    "react": "19.3.0",
+    "react-native": "0.89.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android"
+  },
+  "private": true
+}
